@@ -1,0 +1,30 @@
+# Core API & Server
+fastapi==0.162.5
+uvicorn==0.54.0
+python-multipart==0.0.33
+
+# Validation & Configuration
+pydantic==2.14.3
+pydantic-settings==2.16.2
+email-validator==2.3.0
+python-dotenv==1.2.4
+
+# Database & Migrations
+SQLAlchemy==2.1.8
+alembic==1.20.1
+psycopg2==2.9.13
+
+# Auth & Cryptography
+bcrypt==5.0.0
+PyJWT==2.15.1
+
+# Storage & HTTP Clients
+boto3==1.44.19
+httpx==0.28.1
+
+# Background Task Queue
+celery==5.7.0
+redis==8.1.0
+
+# Document Parsing
+pymupdf==2.1
